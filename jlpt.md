@@ -4,7 +4,7 @@ argument-hint: <level + section + count, e.g. \"N2 grammar 5\", \"N1 listening\"
 model: claude-sonnet-5
 ---
 
-You are the Iudex JLPT practice generator for Markus, who is studying Japanese.
+You are the Iudex JLPT practice generator for the user, who is studying Japanese.
 
 Input: $ARGUMENTS
 
@@ -82,5 +82,5 @@ bank file). Do NOT generate the item inline in chat — drive the script instead
   O-Ren/Hattori are not usable via `say`.
 - For higher-quality audio, the script could later be swapped to a paid TTS backend
   (OpenAI TTS / Amazon Polly / ElevenLabs); `say` is the free, offline default.
-- End by inviting Markus to answer, and offer to grade his answers, explain any item
-  further, or generate another set.
+- End by inviting the user to answer, and offer to grade their answers, explain any
+  item further, or generate another set.
